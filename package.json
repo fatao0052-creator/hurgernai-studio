@@ -1,0 +1,1 @@
+{"name":"hurgernai-studio","version":"1.0.0","private":true,"description":"HURGERNAI AI Creative Studio","scripts":{"start":"node -e \"console.log('Déploiement Vercel serverless')\""}}
